@@ -98,5 +98,27 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-the-rook-v6/",
   "cover": "covers/the-rook-v6.jpg"
+ },
+ {
+  "slug": "hollow-cathedral-rituals-ii",
+  "repo": "sa-hollow-cathedral-rituals-ii",
+  "artist": "HOLLOW CATHEDRAL",
+  "album": "HOLLOW CATHEDRAL — RITUALS II",
+  "tracks": 8,
+  "duration": 1707.0,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-hollow-cathedral-rituals-ii/",
+  "cover": "covers/hollow-cathedral-rituals-ii.jpg"
+ },
+ {
+  "slug": "static-bloom",
+  "repo": "sa-static-bloom",
+  "artist": "Artist TBC",
+  "album": "STATIC BLOOM",
+  "tracks": 6,
+  "duration": 1099.8,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-static-bloom/",
+  "cover": "covers/static-bloom.jpg"
  }
 ];
