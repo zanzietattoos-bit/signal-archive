@@ -219,5 +219,16 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-return-before-breakfast/",
   "cover": "covers/return-before-breakfast.jpg"
+ },
+ {
+  "slug": "under-load",
+  "repo": "sa-under-load",
+  "artist": "Artist TBC",
+  "album": "UNDER LOAD",
+  "tracks": 10,
+  "duration": 1452.3,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-under-load/",
+  "cover": "covers/under-load.jpg"
  }
 ];
