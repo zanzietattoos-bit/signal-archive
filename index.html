@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>Signal Archive</title>
+<link rel="stylesheet" href="shared/archive.css">
+<style>
+header{padding:2rem 1rem 1rem}h1{margin:0;font-size:clamp(1.6rem,5vw,2.6rem);letter-spacing:.12em;text-transform:uppercase}
+.sub{opacity:.7;font-size:.9rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;padding:0 1rem 1rem}
+.filters select,.filters input{background:#18181a;color:inherit;border:1px solid #ffffff33;border-radius:.4rem;padding:.5rem;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;padding:0 1rem 2rem}
+.card{border:1px solid #e9e6df88;border-radius:.6rem;overflow:hidden;background:#141416;display:flex;flex-direction:column}
+.card a{text-decoration:none;color:inherit;display:flex;flex-direction:column;height:100%}
+.card a:hover,.card a:focus-visible{outline:2px solid #e9e6df}
+.card .art{aspect-ratio:1;background:#1d1d20 center/cover no-repeat}
+.card .meta{padding:.75rem}.card h2{font-size:1rem;margin:0 0 .25rem}.card .artist{opacity:.75;font-size:.85rem}
+.badge{display:inline-block;margin:.5rem .3rem 0 0;font-size:.7rem;letter-spacing:.06em;padding:.15rem .4rem;border-radius:.3rem;border:1px solid currentColor;opacity:.8}
+.empty{padding:1rem;opacity:.7}
+footer{padding:0 1rem 3rem;font-size:.8rem;opacity:.6;max-width:46rem}
+</style>
+</head>
+<body>
+<nav class="sa-nav"><strong>Signal Archive</strong><span class="sub">unlisted</span></nav>
+<header>
+  <h1>Signal Archive</h1>
+  <p class="sub">Finished albums. Each one opens in its own listening room.</p>
+</header>
+<div class="filters">
+  <input id="q" type="search" placeholder="Search artist or album" aria-label="Search">
+  <select id="artist" aria-label="Filter by artist"><option value="">All artists</option></select>
+</div>
+<main id="grid" class="grid" aria-live="polite"></main>
+<footer>This page is unlisted and asks search engines not to index it. Each album page carries its own credits. AI-assisted music; see each album for details.</footer>
+<script src="catalogue.js"></script>
+<script>
+(function(){
+  var C = window.SIGNAL_CATALOGUE || [];
+  var grid = document.getElementById('grid'), q = document.getElementById('q'), art = document.getElementById('artist');
+  Array.from(new Set(C.map(function(a){return a.artist}))).sort().forEach(function(n){var o=document.createElement('option');o.value=o.textContent=n;art.appendChild(o);});
+  function fmt(s){s=Math.round(s);return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2)}
+  function render(){
+    var term=q.value.trim().toLowerCase();
+    var rows=C.filter(function(a){ if(art.value&&a.artist!==art.value)return false; return !term||(a.artist+' '+a.album).toLowerCase().indexOf(term)>=0; });
+    grid.innerHTML='';
+    if(!rows.length){var e=document.createElement('p');e.className='empty';e.textContent='Nothing matches.';grid.appendChild(e);return;}
+    rows.forEach(function(a){
+      var card=document.createElement('article');card.className='card';
+      var l=document.createElement('a');l.href=a.href;
+      var artEl=document.createElement('div');artEl.className='art';artEl.setAttribute('role','img');artEl.setAttribute('aria-label','Cover: '+a.album);
+      if(a.cover) artEl.style.backgroundImage='url("'+a.cover.replace(/"/g,'%22')+'")';
+      var meta=document.createElement('div');meta.className='meta';
+      var h=document.createElement('h2');h.textContent=a.album;
+      var ar=document.createElement('div');ar.className='artist';ar.textContent=a.artist;
+      meta.append(h,ar);
+      [a.tracks+' tracks',a.duration?fmt(a.duration):null,a.explicit?'explicit':null].forEach(function(t){if(!t)return;var b=document.createElement('span');b.className='badge';b.textContent=t;meta.appendChild(b);});
+      l.append(artEl,meta);card.appendChild(l);grid.appendChild(card);
+    });
+  }
+  [q,art].forEach(function(x){x.addEventListener('input',render)});
+  render();
+})();
+</script>
+</body>
+</html>
