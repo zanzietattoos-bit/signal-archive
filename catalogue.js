@@ -87,5 +87,16 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-vector-vectorbreach/",
   "cover": "covers/vector-vectorbreach.jpg"
+ },
+ {
+  "slug": "the-rook-v6",
+  "repo": "sa-the-rook-v6",
+  "artist": "THE ROOK",
+  "album": "THE ROOK — V6",
+  "tracks": 12,
+  "duration": 2935.2,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-the-rook-v6/",
+  "cover": "covers/the-rook-v6.jpg"
  }
 ];
