@@ -76,5 +76,16 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-rook-saga-ii-after-the-ascent/",
   "cover": "covers/rook-saga-ii-after-the-ascent.jpg"
+ },
+ {
+  "slug": "vector-vectorbreach",
+  "repo": "sa-vector-vectorbreach",
+  "artist": "VECTOR",
+  "album": "VECTORBREACH",
+  "tracks": 8,
+  "duration": 1458.5,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-vector-vectorbreach/",
+  "cover": "covers/vector-vectorbreach.jpg"
  }
 ];
