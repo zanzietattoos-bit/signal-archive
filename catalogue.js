@@ -230,5 +230,38 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-under-load/",
   "cover": "covers/under-load.jpg"
+ },
+ {
+  "slug": "anunnaki-quorum",
+  "repo": "sa-anunnaki-quorum",
+  "artist": "ANUNNAKI",
+  "album": "QUORUM",
+  "tracks": 8,
+  "duration": 1157.7,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-anunnaki-quorum/",
+  "cover": "covers/anunnaki-quorum.jpg"
+ },
+ {
+  "slug": "steppe-logic",
+  "repo": "sa-steppe-logic",
+  "artist": "Artist TBC",
+  "album": "STEPPE LOGIC",
+  "tracks": 7,
+  "duration": 1541.4,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-steppe-logic/",
+  "cover": "covers/steppe-logic.jpg"
+ },
+ {
+  "slug": "the-weighing",
+  "repo": "sa-the-weighing",
+  "artist": "Artist TBC",
+  "album": "THE WEIGHING",
+  "tracks": 9,
+  "duration": 1918.4,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-the-weighing/",
+  "cover": "covers/the-weighing.jpg"
  }
 ];
