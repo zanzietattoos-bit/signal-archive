@@ -120,5 +120,27 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-static-bloom/",
   "cover": "covers/static-bloom.jpg"
+ },
+ {
+  "slug": "kyoso-engine",
+  "repo": "sa-kyoso-engine",
+  "artist": "KYŌSŌ ENGINE",
+  "album": "KYŌSŌ ENGINE / 無音機関",
+  "tracks": 8,
+  "duration": 2163.1,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-kyoso-engine/",
+  "cover": "covers/kyoso-engine.jpg"
+ },
+ {
+  "slug": "rituals-of-the-wire-and-the-wound",
+  "repo": "sa-rituals-of-the-wire-and-the-wound",
+  "artist": "Artist TBC",
+  "album": "Rituals of the Wire and the Wound",
+  "tracks": 6,
+  "duration": 1204.4,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-rituals-of-the-wire-and-the-wound/",
+  "cover": "covers/rituals-of-the-wire-and-the-wound.jpg"
  }
 ];
