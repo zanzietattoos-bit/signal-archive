@@ -142,5 +142,27 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-rituals-of-the-wire-and-the-wound/",
   "cover": "covers/rituals-of-the-wire-and-the-wound.jpg"
+ },
+ {
+  "slug": "we-ila-awilu",
+  "repo": "sa-we-ila-awilu",
+  "artist": "WE-ILA",
+  "album": "WE-ILA — AWĪLU",
+  "tracks": 12,
+  "duration": 1788.8,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-we-ila-awilu/",
+  "cover": "covers/we-ila-awilu.jpg"
+ },
+ {
+  "slug": "nudimmud-blood-and-clay",
+  "repo": "sa-nudimmud-blood-and-clay",
+  "artist": "NUDIMMUD",
+  "album": "NUDIMMUD — Blood & Clay",
+  "tracks": 12,
+  "duration": 1905.0,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-nudimmud-blood-and-clay/",
+  "cover": "covers/nudimmud-blood-and-clay.jpg"
  }
 ];
