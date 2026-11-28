@@ -263,5 +263,27 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-the-weighing/",
   "cover": "covers/the-weighing.jpg"
+ },
+ {
+  "slug": "unbuilt",
+  "repo": "sa-unbuilt",
+  "artist": "Artist TBC",
+  "album": "UNBUILT",
+  "tracks": 9,
+  "duration": 1822.3,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-unbuilt/",
+  "cover": "covers/unbuilt.jpg"
+ },
+ {
+  "slug": "fare-evaders-live-at-the-campfire",
+  "repo": "sa-fare-evaders-live-at-the-campfire",
+  "artist": "The Fare Evaders",
+  "album": "LIVE AT THE CAMPFIRE (ACOUSTIC)",
+  "tracks": 8,
+  "duration": 1702.3,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-fare-evaders-live-at-the-campfire/",
+  "cover": "covers/fare-evaders-live-at-the-campfire.jpg"
  }
 ];
