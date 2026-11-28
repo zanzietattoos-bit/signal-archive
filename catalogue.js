@@ -164,5 +164,60 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-nudimmud-blood-and-clay/",
   "cover": "covers/nudimmud-blood-and-clay.jpg"
+ },
+ {
+  "slug": "mara-the-second-vote",
+  "repo": "sa-mara-the-second-vote",
+  "artist": "MARA",
+  "album": "MARA — The Second Vote",
+  "tracks": 6,
+  "duration": 665.3,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-mara-the-second-vote/",
+  "cover": "covers/mara-the-second-vote.jpg"
+ },
+ {
+  "slug": "dpool",
+  "repo": "sa-dpool",
+  "artist": "Artist TBC",
+  "album": "DPOOL",
+  "tracks": 9,
+  "duration": 1727.9,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-dpool/",
+  "cover": "covers/dpool.jpg"
+ },
+ {
+  "slug": "tare",
+  "repo": "sa-tare",
+  "artist": "Artist TBC",
+  "album": "TARE",
+  "tracks": 8,
+  "duration": 1123.6,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-tare/",
+  "cover": "covers/tare.jpg"
+ },
+ {
+  "slug": "bulk-zero",
+  "repo": "sa-bulk-zero",
+  "artist": "Artist TBC",
+  "album": "BULK ZERO",
+  "tracks": 8,
+  "duration": 888.2,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-bulk-zero/",
+  "cover": "covers/bulk-zero.jpg"
+ },
+ {
+  "slug": "return-before-breakfast",
+  "repo": "sa-return-before-breakfast",
+  "artist": "Artist TBC",
+  "album": "Return Before Breakfast",
+  "tracks": 6,
+  "duration": 1134.3,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-return-before-breakfast/",
+  "cover": "covers/return-before-breakfast.jpg"
  }
 ];
