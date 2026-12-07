@@ -296,5 +296,17 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-hollow-cathedral/",
   "cover": "covers/hollow-cathedral.jpg"
+ },
+ {
+  "slug": "the-last-question",
+  "repo": "sa-the-last-question",
+  "artist": "Rook Anvil",
+  "album": "THE LAST QUESTION",
+  "tracks": 16,
+  "duration": 4437.6,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-the-last-question/",
+  "cover": "covers/the-last-question.jpg",
+  "note": "not in the download pack yet"
  }
 ];
