@@ -285,5 +285,16 @@ window.SIGNAL_CATALOGUE = [
   "explicit": false,
   "href": "https://zanzietattoos-bit.github.io/sa-fare-evaders-live-at-the-campfire/",
   "cover": "covers/fare-evaders-live-at-the-campfire.jpg"
+ },
+ {
+  "slug": "hollow-cathedral",
+  "repo": "sa-hollow-cathedral",
+  "artist": "Rook & Elias ft. Shane",
+  "album": "THE SIGNAL ARCHIVE: HOLLOW CATHEDRAL",
+  "tracks": 18,
+  "duration": 3659.4,
+  "explicit": false,
+  "href": "https://zanzietattoos-bit.github.io/sa-hollow-cathedral/",
+  "cover": "covers/hollow-cathedral.jpg"
  }
 ];
