@@ -21,6 +21,7 @@ header{padding:2rem 1rem 1rem}h1{margin:0;font-size:clamp(1.6rem,5vw,2.6rem);let
 .badge{display:inline-block;margin:.5rem .3rem 0 0;font-size:.7rem;letter-spacing:.06em;padding:.15rem .4rem;border-radius:.3rem;border:1px solid currentColor;opacity:.8}
 .empty{padding:1rem;opacity:.7}
 footer{padding:0 1rem 3rem;font-size:.8rem;opacity:.6;max-width:46rem}
+.dl{padding:0 1rem 1.25rem}.dl a.dlall{display:inline-block;background:#e9e6df;color:#0e0e10;text-decoration:none;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem;padding:.65rem 1rem;border-radius:.4rem}.dl a.dlall:hover,.dl a.dlall:focus-visible{outline:2px solid #e9e6df;outline-offset:2px}.dl p{margin:.5rem 0 0;font-size:.8rem;opacity:.7}.dl p a{color:inherit}
 </style>
 </head>
 <body>
@@ -33,8 +34,13 @@ footer{padding:0 1rem 3rem;font-size:.8rem;opacity:.6;max-width:46rem}
   <input id="q" type="search" placeholder="Search artist or album" aria-label="Search">
   <select id="artist" aria-label="Filter by artist"><option value="">All artists</option></select>
 </div>
+<div class="dl" id="dl"><a class="dlall" id="dlall" href="https://github.com/zanzietattoos-bit/signal-archive/releases/download/downloads-2026-12-07/signal-archive-offline-part-1-of-2.zip">Download all (2.6 GB)</a><p>26 albums, 228 tracks: MP3s, cover art and HTML players, playable offline. Two zip files (<a href="https://github.com/zanzietattoos-bit/signal-archive/releases/download/downloads-2026-12-07/signal-archive-offline-part-1-of-2.zip">part 1</a>, <a href="https://github.com/zanzietattoos-bit/signal-archive/releases/download/downloads-2026-12-07/signal-archive-offline-part-2-of-2.zip">part 2</a>); extract both into one folder and open index.html. If your browser blocks the second download, use the part links.</p></div>
 <main id="grid" class="grid" aria-live="polite"></main>
 <footer>This page is unlisted and asks search engines not to index it. Each album page carries its own credits. AI-assisted music; see each album for details.</footer>
+<script>
+(function(){var b=document.getElementById('dlall');if(!b)return;var u=['https://github.com/zanzietattoos-bit/signal-archive/releases/download/downloads-2026-12-07/signal-archive-offline-part-1-of-2.zip','https://github.com/zanzietattoos-bit/signal-archive/releases/download/downloads-2026-12-07/signal-archive-offline-part-2-of-2.zip'];
+b.addEventListener('click',function(e){e.preventDefault();u.forEach(function(x,i){setTimeout(function(){var a=document.createElement('a');a.href=x;a.download='';a.style.display='none';document.body.appendChild(a);a.click();a.remove();},i*1500);});});})();
+</script>
 <script src="catalogue.js"></script>
 <script>
 (function(){
